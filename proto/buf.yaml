@@ -1,0 +1,10 @@
+# buf.yaml
+version: v1
+name: buf.build/Layertechnology/poly_grpc
+
+lint:
+  use:
+    - DEFAULT
+breaking:
+  use:
+    - FILE
